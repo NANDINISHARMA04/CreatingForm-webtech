@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Form</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #2bb0f7, #38d3ff);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .contact-box {
+            background: #fff;
+            width: 350px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        .contact-box h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .contact-box label {
+            font-weight: bold;
+            display: block;
+            margin-top: 12px;
+        }
+
+        .contact-box input,
+        .contact-box textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        .contact-box textarea {
+            resize: none;
+            height: 80px;
+        }
+
+        .contact-box button {
+            width: 100%;
+            margin-top: 15px;
+            padding: 10px;
+            background: #4aa9ff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .contact-box button:hover {
+            background: #2b8be8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contact-box">
+
+        <h2>Contact Us</h2>
+
+        <form>
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" placeholder="Enter your mobile number" required>
+
+            <label>Subject</label>
+            <input type="text" placeholder="Enter subject" required>
+
+            <label>Message</label>
+            <textarea placeholder="Enter your message"></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
